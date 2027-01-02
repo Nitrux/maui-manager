@@ -8,7 +8,8 @@
 
 set -euo pipefail
 
-# MauiKit software MUST be built with CMake and ECM; NEVER use Meson.
+#--  MauiKit software must be built with CMake and ECM; never use Meson.
+
 
 # -- Prepare source.
 
